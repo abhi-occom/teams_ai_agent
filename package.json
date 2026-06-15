@@ -1,0 +1,16 @@
+{
+  "name": "teams-ai-bot",
+  "version": "1.0.0",
+  "description": "Teams bot with Anthropic AI integration",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.1",
+    "botbuilder": "^4.23.3",
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2"
+  }
+}
